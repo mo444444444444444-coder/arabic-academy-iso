@@ -1,0 +1,20 @@
+window.CONFIG = {
+  BRAND: "أكاديمية الفصحى",
+  TEACHER_NAME: "أ. محمد شعبان",
+  TAGLINE: "تعليم بمستوى عالمي، من موبايلك",
+  HERO_BADGE: "منصة تعليمية متكاملة",
+  BIO: "",
+  GRADE: "المرحلة الثانوية",
+  SUBJECTS: ["اللغة العربية"],
+  LOGO_URL: "",
+  LOGO_LETTER: "أ",
+  PHOTO_URL: "",
+  COLOR_PRIMARY: "#062b24",
+  COLOR_ACCENT: "#e8b84a",
+  WHATSAPP: "201146808655",
+  PAYMENT_INFO: "حوّل على فودافون كاش أو إنستاباي وابعت صورة التحويل على واتساب، وهتستلم كود التفعيل.",
+  SUPABASE_URL: "https://txrodfvzcpjesjdggpyq.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_Y5mpWsinfU4BrFqZUzT2Bg_1ZRSFjwg",
+  STORAGE_KEY: "academy_arabic_academy_iso",
+  DEMO_TEACHER_PASSWORD: ""
+};
